@@ -11,7 +11,7 @@
 
 | Check | Passed? | What I read |
 | --- | --- | --- |
-| 1. Git and GitHub | Not tested yet | No GitHub Desktop; using command line |
+| 1. Git and GitHub | Passed| Done with git on the command line (no GitHub Desktop) |
 | 2. The terminal | Passed | — |
 | 3. Reading TypeScript | Passed only after correction | Got the 404 and the 2.5 questions wrong at first |
 | 4. HTTP, JSON and APIs | Passed | — |
